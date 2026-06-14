@@ -1,0 +1,7 @@
+.env
+output/
+__pycache__/
+*.pyc
+*.db
+*.mp4
+*.mp4
